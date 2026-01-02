@@ -1,0 +1,2 @@
+vaiabel konstan adalah variabel dayanya yang tidak bisa dirubah setelah pertama kali di set
+
